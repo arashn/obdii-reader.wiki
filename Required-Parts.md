@@ -1,4 +1,4 @@
-Below is a table of parts needed to build this system. For your convenience, I have added links to each of the parts on DigiKey, but you may purchase these parts from any vendor you wish.
+Below is a table of parts needed to build this system. For your convenience, I have added links to each of the parts on DigiKey or Radioshack, but you may purchase these parts from any vendor you wish.
 
 **Note**: You are not required to have the exact parts as the ones listed below; you may use an equivalent part that you believe will work in the system. However, I used the parts listed below in building this project, so if you use parts other than the ones listed below, the steps for building the system may differ from the instructions I have described.
 
